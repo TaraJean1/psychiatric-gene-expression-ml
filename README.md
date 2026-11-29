@@ -76,51 +76,10 @@ Cross-validation is used during model development and selection, while a held-ou
 
 The final results and comparison of models are presented in `06_final_results_and_conclusions.ipynb`.
 
-## Setup and Installation
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/TaraJean1/psychiatric-gene-expression-ml.git
-cd psychiatric-gene-expression-ml
-```
-
-### 2. Create a Python environment
-
-```bash
-python -m venv .venv
-```
-
-Activate the environment:
-
-**Windows**
-
-```bash
-.venv\Scripts\activate
-```
-
-**macOS/Linux**
-
-```bash
-source .venv/bin/activate
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Start Jupyter
-
-```bash
-jupyter lab
-```
-
 ## Running the Project
 
 1. Clone or download the repository.
-2. Install the required dependencies using `requirements.txt`.
+2. Install the required dependencies using `requirements.md`.
 3. Follow `data/README.md` to obtain and prepare the dataset.
 4. Open JupyterLab from the project environment.
 5. Run the notebooks in numerical order, from `01_data_exploration.ipynb` through `06_final_results_and_conclusions.ipynb`.
@@ -137,4 +96,4 @@ The held-out test set is also small, meaning that individual predictions can sub
 
 The dataset represents a specific study and biological context, so findings may not generalise to other populations or datasets.
 
-This project is an exploratory machine-learning investigation for academic purposes. The models are not clinically validated diagnostic tools, and their predictions should not be used to diagnose or make decisions about individuals. Predictive associations between gene-expression features and diagnostic labels do not establish causal biological relationships.
+This project is an exploratory machine-learning investigation for academic purposes. Predictive associations between gene-expression features and diagnostic labels do not establish causal biological relationships.
